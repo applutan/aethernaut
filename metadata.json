@@ -1,0 +1,5 @@
+{
+  "name": "Aetherinaut",
+  "description": "A 3D dynamical systems laboratory for exploring vector fields, invariant manifolds, and chaotic attractors with real-time particle simulation and spectral analysis.",
+  "requestFramePermissions": []
+}
